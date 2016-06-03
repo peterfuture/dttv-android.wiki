@@ -1,40 +1,16 @@
-1 安装sdk ndk
+##编译环境
+* 平台：ubuntu1404
+* Android: 4.4
 
-2 生成交叉编译链
+##编译步骤
+1. 安装[交叉编译链](https://github.com/peterfuture/dttv-android/wiki/1-%E5%AE%89%E8%A3%85android-arm%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91%E9%93%BE)
+2. 编译[ffmpeg-android](https://github.com/peterfuture/ffmpeg_android)
+3. 编译[dtplayer](https://github.com/peterfuture/dtplayer_c)
+4. 将libdtp.so拷贝到 dttv/3rd/libdtp/armeabi-v7a
+5. 使用android studio 加载并编译dttv项目
 
-$ANDROID_NDK/build/tools/make-standalone-toolchain.sh --platform=android-14 --install-dir=/opt/toolchains/android-ndk-r8d-android-14-arm-linux-androideabi-4.6/
+## 联系开发者
 
-3 设置环境变量：
-
-export ANDROID_SDK=/PATH/TO/adt_x64/sdk
-
-export ANDROID_NDK=/PATH/TO/android-ndk-r9
-
-export ANDROID_TOOL_CHAIN=/opt/toolchains/android-ndk-r8d-android-14-arm-linux-androideabi-4.6/
-
-export ANDROID_TOOL_CHAIN_BIN=/opt/toolchains/android-ndk-r8d-android-14-arm-linux-androideabi-4.6/bin/
-
-export PATH=$PATH:$ANDROID_TOOL_CHAIN_BIN
-export PATH=$PATH:$ANDROID_NDK
-
-4 下载并编译aosp代码树
-
-5 设置aosp环境变量
-
-export AOSP_TREE = /PATH/TO/AOSP
-
-export AOSP_OUT = $(AOSP_TREE)/out/target/product/platform/
-
-5 编译dttv-android
-
-5.1 JNI 
-
-cd dttv/jni & ndk-build (refer to readme under jni)
-
-5.2 build apk with eclipse
-
-6 Help
-
-APK: shihuaxian001@126.com
-
-DTPLAYER: peter_future@outlook.com
+* peter_future@outlook.com
+* shihuaxian001@126.com
+* QQ群：229224768
