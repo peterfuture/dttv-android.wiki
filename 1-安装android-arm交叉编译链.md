@@ -8,7 +8,7 @@
 
 2 利用android studio下载安装sdk和ndk
 
-3 设置环境变量：ANDROID_NDK=/home/sunjiwei/usr/android/Android_Sdk/ndk-bundle
+3 设置环境变量：ANDROID_NDK=/path/to/usr/android/Android_Sdk/ndk-bundle
 
 4 利用NDK生成交叉编译链
 
