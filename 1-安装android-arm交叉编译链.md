@@ -26,17 +26,17 @@
 * export PATH=$PATH:$ANDROID_SYSROOT
 
 5 利用NDK生成交叉编译链 - 64bit
-$ANDROID_NDK/build/tools/make-standalone-toolchain.sh --force --platform=android-21 --toolchain=aarch64-linux-android-4.9 --install-dir=android-ndk-r11c-android-21-arm64-linux-androideabi-4.9
+sudo $ANDROID_NDK/build/tools/make-standalone-toolchain.sh --force --platform=android-21 --toolchain=aarch64-linux-android-4.9 --install-dir=android-ndk-r11c-android-21-arm64-linux-androideabi-4.9
 设置环境变量
-* ANDROID_TOOL_CHAIN_64=/opt/toolchains/android-ndk-r11c-android-19-arm32-linux-androideabi-4.9
-* ANDROID_TOOL_CHAIN_BIN_64=/opt/toolchains/android-ndk-r11c-android-19-arm32-linux-androideabi-4.9/bin
+* ANDROID_TOOL_CHAIN_64=/opt/toolchains/android-ndk-r11c-android-21-arm64-linux-androideabi-4.9
+* ANDROID_TOOL_CHAIN_BIN_64=/opt/toolchains/android-ndk-r11c-android-21-arm64-linux-androideabi-4.9/bin
 * ANDROID_SYSROOT_64=$ANDROID_NDK/platforms/android-21/arch-arm
 * export ANDROID_NDK_64
 * export ANDROID_TOOL_CHAIN_64
 * export ANDROID_TOOL_CHAIN_BIN_64
-* export PATH=$PATH:$ANDROID_TOOL_CHAIN_BIN
+* export PATH=$PATH:$ANDROID_TOOL_CHAIN_BIN_64
 * export PATH=$PATH:$ANDROID_NDK
-* export PATH=$PATH:$ANDROID_SYSROOT
+* export PATH=$PATH:$ANDROID_SYSROOT_64
 
 6 测试交叉编译链
 
