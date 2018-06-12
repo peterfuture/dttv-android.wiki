@@ -12,12 +12,12 @@
 
 4 利用NDK生成交叉编译链 - 32bit
 
-命令： $ANDROID_NDK/build/tools/make_standalone_toolchain.py --api=27 --arch=arm --install-dir=/opt/toolchains/android-ndk-r11c-android-27-arm32-linux-androideabi-4.9 --force
+命令： $ANDROID_NDK/build/tools/make_standalone_toolchain.py --api=19 --arch=arm --install-dir=/opt/toolchains/android-ndk-r11c-android-19-arm32-linux-androideabi-4.9 --force
 
 设置环境变量
-* ANDROID_TOOL_CHAIN=/opt/toolchains/android-ndk-r11c-android-27-arm32-linux-androideabi-4.9
-* ANDROID_TOOL_CHAIN_BIN=/opt/toolchains/android-ndk-r11c-android-27-arm32-linux-androideabi-4.9/bin
-* ANDROID_SYSROOT=$ANDROID_NDK/platforms/android-27/arch-arm
+* ANDROID_TOOL_CHAIN=/opt/toolchains/android-ndk-r11c-android-19-arm32-linux-androideabi-4.9
+* ANDROID_TOOL_CHAIN_BIN=/opt/toolchains/android-ndk-r11c-android-19-arm32-linux-androideabi-4.9/bin
+* ANDROID_SYSROOT=$ANDROID_NDK/platforms/android-19/arch-arm
 * export ANDROID_NDK
 * export ANDROID_TOOL_CHAIN
 * export ANDROID_TOOL_CHAIN_BIN
