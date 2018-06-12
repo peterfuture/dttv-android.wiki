@@ -12,12 +12,12 @@
 
 4 利用NDK生成交叉编译链 - 32bit
 
-命令： $ANDROID_NDK/build/tools/make-standalone-toolchain.sh --platform=android-19 --arch=arm --install-dir=/opt/toolchains/android-ndk-r11c-android-19-arm32-linux-androideabi-4.9
+命令： $ANDROID_NDK/build/tools/make-standalone-toolchain.sh --platform=android-27 --arch=arm --install-dir=/opt/toolchains/android-ndk-r11c-android-27-arm32-linux-androideabi-4.9
 
 设置环境变量
-* ANDROID_TOOL_CHAIN=/opt/toolchains/android-ndk-r11c-android-19-arm32-linux-androideabi-4.9
-* ANDROID_TOOL_CHAIN_BIN=/opt/toolchains/android-ndk-r11c-android-19-arm32-linux-androideabi-4.9/bin
-* ANDROID_SYSROOT=$ANDROID_NDK/platforms/android-19/arch-arm
+* ANDROID_TOOL_CHAIN=/opt/toolchains/android-ndk-r11c-android-27-arm32-linux-androideabi-4.9
+* ANDROID_TOOL_CHAIN_BIN=/opt/toolchains/android-ndk-r11c-android-27-arm32-linux-androideabi-4.9/bin
+* ANDROID_SYSROOT=$ANDROID_NDK/platforms/android-27/arch-arm
 * export ANDROID_NDK
 * export ANDROID_TOOL_CHAIN
 * export ANDROID_TOOL_CHAIN_BIN
@@ -26,11 +26,11 @@
 * export PATH=$PATH:$ANDROID_SYSROOT
 
 5 利用NDK生成交叉编译链 - 64bit
-sudo $ANDROID_NDK/build/tools/make-standalone-toolchain.sh --force --platform=android-21 --toolchain=aarch64-linux-android-4.9 --install-dir=android-ndk-r11c-android-21-arm64-linux-androideabi-4.9
+sudo $ANDROID_NDK/build/tools/make-standalone-toolchain.sh --force --platform=android-27 --toolchain=aarch64-linux-android-4.9 --install-dir=/opt/toolchains/android-ndk-r11c-android-27-arm64-linux-androideabi-4.9
 设置环境变量
-* ANDROID_TOOL_CHAIN_64=/opt/toolchains/android-ndk-r11c-android-21-arm64-linux-androideabi-4.9
-* ANDROID_TOOL_CHAIN_BIN_64=/opt/toolchains/android-ndk-r11c-android-21-arm64-linux-androideabi-4.9/bin
-* ANDROID_SYSROOT_64=$ANDROID_NDK/platforms/android-21/arch-arm
+* ANDROID_TOOL_CHAIN_64=/opt/toolchains/android-ndk-r11c-android-27-arm64-linux-androideabi-4.9
+* ANDROID_TOOL_CHAIN_BIN_64=/opt/toolchains/android-ndk-r11c-android-27-arm64-linux-androideabi-4.9/bin
+* ANDROID_SYSROOT_64=$ANDROID_NDK/platforms/android-27/arch-arm
 * export ANDROID_NDK_64
 * export ANDROID_TOOL_CHAIN_64
 * export ANDROID_TOOL_CHAIN_BIN_64
