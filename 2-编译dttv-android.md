@@ -11,5 +11,5 @@
 
 ## 依赖项目
 >
-* [dtplayer](https://github.com/peterfuture/dtplayer_c)
-* [ffmpeg](https://github.com/peterfuture/ffmpeg_android)
+* [dtplayer](dtplayer_c)
+* [ffmpeg](ffmpeg_android)
