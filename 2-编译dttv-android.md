@@ -13,9 +13,3 @@
 >
 * [dtplayer](https://github.com/peterfuture/dtplayer_c)
 * [ffmpeg](https://github.com/peterfuture/ffmpeg_android)
-
-## 联系开发者
-
-* peter_future@outlook.com
-* shihuaxian001@126.com
-* QQ群：229224768
